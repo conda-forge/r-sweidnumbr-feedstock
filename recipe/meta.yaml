@@ -3,7 +3,7 @@
 
 package:
   name: r-sweidnumbr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 174b6d0ffa43d08febebf2e8d7cf4eefed8e057bf479594e0b91f30b7932f870
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
